@@ -25,12 +25,16 @@ body {
   font-family: var(--system-ui);
 }
 
+<<<<<<< Updated upstream
 #__next {
   width: 100%;
   height: 100%;
   display: flex;
 }
 
+=======
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
 .interface {
   width: 100%;
   height: 100%;
@@ -38,6 +42,23 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+<<<<<<< Updated upstream
+=======
+  padding: 20px;
+=======
+/* reset */
+button {
+  all: unset;
+
+  cursor: pointer;
+}
+
+#__next {
+  width: inherit;
+  height: inherit;
+  overflow: inherit;
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes
 }
 
 .container {
@@ -69,6 +90,90 @@ body {
   margin: 0;
 }
 
+<<<<<<< Updated upstream
+=======
+.nav-bar {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  justify-content: center;
+  padding: 10px;
+}
+
+.logo-link {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: #f7f7f7;
+  text-decoration: none;
+}
+
+button.user-menu {
+  margin-left: auto;
+}
+
+.user-avatar {
+  display: flex;
+  width: 30px;
+  height: 30px;
+  border-radius: 100%;
+}
+
+.user-avatar__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.user-menu__dropdown {
+  padding: 10px;
+  border: 1px solid #ccc;
+  background: #f7f7f7;
+}
+
+.user-menu__dropdown__item {
+  color: #343434;
+}
+
+.user-menu__dropdown__item a {
+  color: #343434;
+  text-decoration: none;
+}
+
+.menu-action__logout {
+  cursor: pointer;
+}
+
+.powered-by {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 10px;
+  color: #f7f7f7;
+}
+
+.powered-by a {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: #f7f7f7;
+  text-decoration: none;
+  margin-right: 3px;
+}
+
+.powered-by a:last-child {
+  margin-right: 0;
+}
+
+>>>>>>> Stashed changes
 .player {
   width: 100%;
   height: 100%;
@@ -498,6 +603,7 @@ body {
   font-weight: normal;
   margin: 0;
 }
+<<<<<<< Updated upstream
 
 .welcome {
   width: 100%;
@@ -612,3 +718,91 @@ body {
 .btn-spotify__next {
   left: 100%;
 }
+=======
+<<<<<<< Updated upstream
+=======
+
+.conversation {
+  height: 45%;
+  max-height: 600px;
+  overflow-x: hidden;
+  overflow-y: scroll;
+}
+
+.settings-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+}
+
+.settings-form__field > label {
+  margin-bottom: 5px;
+}
+
+.settings-form__field {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.settings-form__toggle__container {
+  width: 42px;
+  height: 25px;
+  background-color: #676767;
+  border-radius: 9999px;
+  position: relative;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+  cursor: pointer;
+}
+
+.settings-form__toggle__container:focus {
+  box-shadow: 0 0 0 2px black;
+}
+
+.settings-form__toggle__container[data-state='checked'] {
+  background-color: black;
+}
+
+.settings-form__toggle__switch {
+  display: block;
+  width: 21px;
+  height: 21px;
+  background-color: white;
+  border-radius: 9999px;
+  transition: transform 100ms;
+  transform: translateX(2px);
+  will-change: transform;
+}
+.settings-form__toggle__switch[data-state='checked'] {
+  transform: translateX(19px);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  padding: 0 15px;
+  font-size: 15px;
+  line-height: 1;
+  font-weight: 500;
+  height: 35px;
+  width: 100%;
+
+  background-color: #dcdcdc;
+  color: #343434;
+
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #ccc;
+}
+
+.button:focus {
+  box-shadow: 0 0 0 2px black;
+}
+>>>>>>> Stashed changes
+>>>>>>> Stashed changes

@@ -41,6 +41,7 @@ export interface Database {
           first_name: string | null
           id: string
           last_seen: string | null
+          playlist_visibility: string | null
           updated_at: string | null
           username: string | null
         }

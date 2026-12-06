@@ -1,6 +1,21 @@
 import type { ChatCompletionRequestMessage } from 'openai'
 import type { Track } from '@spotify/web-api-ts-sdk'
 
+<<<<<<< Updated upstream
+=======
+import type { Database } from '../types/database.types'
+
+export type UserProfile = Pick<
+  Database['public']['Tables']['profiles']['Row'],
+  | 'username'
+  | 'avatar_url'
+  | 'first_name'
+  | 'last_seen'
+  | 'bot_persona'
+  | 'playlist_visibility'
+>
+
+>>>>>>> Stashed changes
 export type MemoryState =
   | 'default'
   | 'core'
