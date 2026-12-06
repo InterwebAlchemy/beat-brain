@@ -18,12 +18,23 @@ export type UserProfile = Pick<
 >
 
 const useProfile = (): UserProfile | null => {
+<<<<<<< Updated upstream
   const supabase = useSupabaseClient<Database>()
   const session = useSession()
   const user = useUser()
 
   const [profile, setProfile] = useState<UserProfile | null>(null)
 
+=======
+  const [profile, setProfile] = useState<UserProfile | null>(null)
+
+  const userRequest = new AbortController()
+
+  const supabase = useSupabaseClient<Database>()
+  let session = useSession()
+  let user = useUser()
+
+>>>>>>> Stashed changes
   useEffect(() => {
     if (session !== null) {
       const aboutToExpiredOrAlreadyExpired =
@@ -83,6 +94,11 @@ const useProfile = (): UserProfile | null => {
               console.error(error)
             }
 
+<<<<<<< Updated upstream
+=======
+            console.log('profile', data)
+
+>>>>>>> Stashed changes
             setProfile(data)
           })
         /* eslint-enable @typescript-eslint/no-floating-promises */
@@ -90,11 +106,14 @@ const useProfile = (): UserProfile | null => {
         console.error(error)
       }
     }
+  }, [session?.access_token, user?.id, profile?.username])
 
+  useEffect(() => {
     return () => {
+      console.log('Cancelling user profile request')
       userRequest.abort()
     }
-  }, [session?.access_token, user?.id, profile?.username])
+  }, [])
 
   return profile
 }

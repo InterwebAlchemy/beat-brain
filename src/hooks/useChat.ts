@@ -255,8 +255,11 @@ const useChat = (): {
         seedUserDetails()
           .then(() => {
             seeded.current = true
+<<<<<<< Updated upstream
 
             setReady(true)
+=======
+>>>>>>> Stashed changes
           })
           .catch((error) => {
             console.error(error)
@@ -265,11 +268,22 @@ const useChat = (): {
     }
 
     return () => {
+<<<<<<< Updated upstream
       topArtistsRequest.abort()
       currentTrackRequest.abort()
     }
   }, [conversation?.id, profile?.username])
 
+=======
+      seedingRequest.abort()
+    }
+  }, [conversation?.id, profile?.username])
+
+  useEffect(() => {
+    setReady(seeded?.current)
+  }, [seeded])
+
+>>>>>>> Stashed changes
   return {
     ready,
     conversation,

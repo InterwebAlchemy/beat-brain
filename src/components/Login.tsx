@@ -14,9 +14,13 @@ const Login = ({ afterLogin, size = 'lg' }: LoginProps): React.ReactElement => {
   const supabase = useSupabaseClient()
 
   const onClick = (): void => {
-    handleAuthentication().catch((error) => {
-      console.error(error)
-    })
+    handleAuthentication()
+      .then(async () => {
+        await afterLogin?.()
+      })
+      .catch((error) => {
+        console.error(error)
+      })
   }
 
   const handleAuthentication = async (): Promise<void> => {
